@@ -14,15 +14,15 @@ x install cri-tools
 
 ## Code insight
 
-Total: **921,283** lines of code across **2764** files in the top 5 languages.
+Total: **931,866** lines of code across **2799** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 906,271 | 163,843 | 90,008 | 2666 |
+| Go | 916,697 | 178,414 | 91,897 | 2700 |
 | AssemblyGAS | 6,920 | 439 | 1,833 | 52 |
-| Protobuf | 3,557 | 7,946 | 1,636 | 10 |
-| Sh | 1,690 | 399 | 200 | 19 |
-| Yaml | 1,253 | 66 | 109 | 17 |
+| Protobuf | 3,568 | 8,079 | 1,640 | 10 |
+| Sh | 1,737 | 432 | 217 | 20 |
+| Yaml | 1,255 | 66 | 109 | 17 |
 
 ## OpenSSF Scorecard
 
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.37.0` (2026-09-01)
-- **Last commit**: 2026-12-01
+- **Last commit**: 2026-12-08
 - **Assets in release**: 54
 
 ## Popularity
 
-- **Stars**: 2,035 · **Forks**: 496 · **Open issues**: 425 · **Contributors**: 576
+- **Stars**: 2,036 · **Forks**: 496 · **Open issues**: 425 · **Contributors**: 576
 
 ## Totals (cumulative)
 
-- **Releases**: 43 · **Merged PRs**: 1564 · **Open PRs**: 9 · **Closed issues**: 420 · **Open issues**: 5 · **Commits**: 3255
+- **Releases**: 43 · **Merged PRs**: 1568 · **Open PRs**: 8 · **Closed issues**: 420 · **Open issues**: 5 · **Commits**: 3263
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 7 | 0 | 0 | 1 | 8 |
-| last60d | 2026-10-07 | 0 | 18 | 3 | 0 | 1 | 19 |
-| 90d | 2026-09-07 | 0 | 39 | 6 | 2 | 2 | 40 |
-| last180d | 2026-06-09 | 1 | 81 | 8 | 6 | 2 | 89 |
-| 360d | 2025-12-11 | 2 | 206 | 9 | 17 | 4 | 218 |
-| last720d | 2024-12-16 | 5 | 380 | 9 | 36 | 4 | 766 |
+| 30d | 2026-11-08 | 0 | 10 | 0 | 0 | 1 | 7 |
+| last60d | 2026-10-09 | 0 | 20 | 3 | 0 | 1 | 18 |
+| 90d | 2026-09-09 | 0 | 42 | 5 | 2 | 1 | 42 |
+| last180d | 2026-06-11 | 1 | 85 | 7 | 6 | 2 | 90 |
+| 360d | 2025-12-13 | 2 | 209 | 8 | 17 | 4 | 220 |
+| last720d | 2024-12-18 | 5 | 381 | 8 | 36 | 4 | 770 |
 
 ## Release assets
 
@@ -132,4 +132,4 @@ Install metadata for cri-tools lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:43:42Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T12:07:40Z._

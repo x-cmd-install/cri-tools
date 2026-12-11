@@ -14,11 +14,11 @@ x install cri-tools
 
 ## Code insight
 
-Total: **931,975** lines of code across **2798** files in the top 5 languages.
+Total: **927,873** lines of code across **2792** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 916,804 | 178,425 | 91,889 | 2699 |
+| Go | 912,702 | 166,846 | 90,367 | 2693 |
 | AssemblyGAS | 6,920 | 439 | 1,833 | 52 |
 | Protobuf | 3,568 | 8,079 | 1,640 | 10 |
 | Sh | 1,739 | 432 | 217 | 20 |
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,040 · **Forks**: 496 · **Open issues**: 425 · **Contributors**: 576
+- **Stars**: 2,040 · **Forks**: 496 · **Open issues**: 425 · **Contributors**: 578
 
 ## Totals (cumulative)
 
-- **Releases**: 43 · **Merged PRs**: 1569 · **Open PRs**: 10 · **Closed issues**: 420 · **Open issues**: 5 · **Commits**: 3265
+- **Releases**: 43 · **Merged PRs**: 1570 · **Open PRs**: 9 · **Closed issues**: 420 · **Open issues**: 5 · **Commits**: 3267
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 9 | 2 | 0 | 1 | 8 |
-| last60d | 2026-10-11 | 0 | 21 | 5 | 0 | 1 | 19 |
-| 90d | 2026-09-11 | 0 | 42 | 6 | 2 | 1 | 43 |
-| last180d | 2026-06-13 | 1 | 85 | 9 | 6 | 2 | 91 |
-| 360d | 2025-12-15 | 2 | 208 | 10 | 17 | 4 | 221 |
-| last720d | 2024-12-20 | 5 | 380 | 10 | 36 | 4 | 766 |
+| 30d | 2026-11-11 | 0 | 10 | 1 | 0 | 1 | 9 |
+| last60d | 2026-10-12 | 0 | 20 | 4 | 0 | 1 | 20 |
+| 90d | 2026-09-12 | 0 | 43 | 5 | 2 | 1 | 44 |
+| last180d | 2026-06-14 | 1 | 86 | 8 | 6 | 2 | 92 |
+| 360d | 2025-12-16 | 2 | 209 | 9 | 17 | 4 | 222 |
+| last720d | 2024-12-21 | 5 | 381 | 9 | 36 | 4 | 768 |
 
 ## Release assets
 
@@ -132,4 +132,4 @@ Install metadata for cri-tools lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T16:00:21Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:25:39Z._

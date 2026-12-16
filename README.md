@@ -14,7 +14,7 @@ x install cri-tools
 
 ## Code insight
 
-Total: **929,771** lines of code across **2798** files in the top 5 languages.
+Total: **929,773** lines of code across **2798** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -22,7 +22,7 @@ Total: **929,771** lines of code across **2798** files in the top 5 languages.
 | AssemblyGAS | 6,920 | 439 | 1,833 | 52 |
 | Protobuf | 3,568 | 8,079 | 1,640 | 10 |
 | Sh | 1,739 | 432 | 217 | 20 |
-| Yaml | 1,264 | 66 | 110 | 17 |
+| Yaml | 1,266 | 65 | 110 | 17 |
 
 ## OpenSSF Scorecard
 
@@ -41,87 +41,87 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v1.37.0` (2026-09-01)
+- **Latest**: `v1.38.0` (2026-12-16)
 - **Last commit**: 2026-12-15
 - **Assets in release**: 54
 
 ## Popularity
 
-- **Stars**: 2,038 · **Forks**: 495 · **Open issues**: 426 · **Contributors**: 579
+- **Stars**: 2,039 · **Forks**: 495 · **Open issues**: 426 · **Contributors**: 579
 
 ## Totals (cumulative)
 
-- **Releases**: 43 · **Merged PRs**: 1571 · **Open PRs**: 9 · **Closed issues**: 420 · **Open issues**: 6 · **Commits**: 3270
+- **Releases**: 44 · **Merged PRs**: 1572 · **Open PRs**: 10 · **Closed issues**: 422 · **Open issues**: 4 · **Commits**: 3272
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 8 | 1 | 0 | 2 | 8 |
-| last60d | 2026-10-16 | 0 | 19 | 2 | 0 | 2 | 20 |
-| 90d | 2026-09-16 | 0 | 42 | 5 | 2 | 2 | 40 |
-| last180d | 2026-06-18 | 1 | 84 | 8 | 5 | 3 | 93 |
-| 360d | 2025-12-20 | 2 | 210 | 9 | 17 | 5 | 224 |
-| last720d | 2024-12-25 | 5 | 381 | 9 | 35 | 5 | 771 |
+| 30d | 2026-11-16 | 1 | 9 | 2 | 2 | 0 | 9 |
+| last60d | 2026-10-17 | 1 | 20 | 3 | 2 | 0 | 21 |
+| 90d | 2026-09-17 | 1 | 43 | 6 | 4 | 0 | 41 |
+| last180d | 2026-06-19 | 2 | 84 | 9 | 7 | 1 | 94 |
+| 360d | 2025-12-21 | 3 | 211 | 10 | 19 | 3 | 225 |
+| last720d | 2024-12-26 | 6 | 382 | 10 | 37 | 3 | 770 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [crictl-v1.37.0-darwin-amd64.tar.gz](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/crictl-v1.37.0-darwin-amd64.tar.gz) | 19.5 MiB | `native/darwin/x64` |
-| [crictl-v1.37.0-darwin-amd64.tar.gz.sha256](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/crictl-v1.37.0-darwin-amd64.tar.gz.sha256) | 65 B | `native/darwin/x64` |
-| [crictl-v1.37.0-darwin-amd64.tar.gz.sha512](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/crictl-v1.37.0-darwin-amd64.tar.gz.sha512) | 129 B | `native/darwin/x64` |
-| [crictl-v1.37.0-darwin-arm64.tar.gz](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/crictl-v1.37.0-darwin-arm64.tar.gz) | 18.2 MiB | `native/darwin/arm64` |
-| [crictl-v1.37.0-darwin-arm64.tar.gz.sha256](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/crictl-v1.37.0-darwin-arm64.tar.gz.sha256) | 65 B | `native/darwin/arm64` |
-| [crictl-v1.37.0-darwin-arm64.tar.gz.sha512](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/crictl-v1.37.0-darwin-arm64.tar.gz.sha512) | 129 B | `native/darwin/arm64` |
-| [crictl-v1.37.0-linux-386.tar.gz](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/crictl-v1.37.0-linux-386.tar.gz) | 17.8 MiB | `native/unknown` |
-| [crictl-v1.37.0-linux-386.tar.gz.sha256](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/crictl-v1.37.0-linux-386.tar.gz.sha256) | 65 B | `other` |
-| [crictl-v1.37.0-linux-386.tar.gz.sha512](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/crictl-v1.37.0-linux-386.tar.gz.sha512) | 129 B | `other` |
-| [crictl-v1.37.0-linux-amd64.tar.gz](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/crictl-v1.37.0-linux-amd64.tar.gz) | 18.6 MiB | `native/linux/x64` |
-| [crictl-v1.37.0-linux-amd64.tar.gz.sha256](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/crictl-v1.37.0-linux-amd64.tar.gz.sha256) | 65 B | `native/linux/x64` |
-| [crictl-v1.37.0-linux-amd64.tar.gz.sha512](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/crictl-v1.37.0-linux-amd64.tar.gz.sha512) | 129 B | `native/linux/x64` |
-| [crictl-v1.37.0-linux-arm64.tar.gz](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/crictl-v1.37.0-linux-arm64.tar.gz) | 17.0 MiB | `native/linux/arm64` |
-| [crictl-v1.37.0-linux-arm64.tar.gz.sha256](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/crictl-v1.37.0-linux-arm64.tar.gz.sha256) | 65 B | `native/linux/arm64` |
-| [crictl-v1.37.0-linux-arm64.tar.gz.sha512](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/crictl-v1.37.0-linux-arm64.tar.gz.sha512) | 129 B | `native/linux/arm64` |
-| [crictl-v1.37.0-linux-mips64le.tar.gz](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/crictl-v1.37.0-linux-mips64le.tar.gz) | 16.4 MiB | `native/unknown` |
-| [crictl-v1.37.0-linux-mips64le.tar.gz.sha256](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/crictl-v1.37.0-linux-mips64le.tar.gz.sha256) | 65 B | `other` |
-| [crictl-v1.37.0-linux-mips64le.tar.gz.sha512](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/crictl-v1.37.0-linux-mips64le.tar.gz.sha512) | 129 B | `other` |
-| [crictl-v1.37.0-linux-ppc64le.tar.gz](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/crictl-v1.37.0-linux-ppc64le.tar.gz) | 17.3 MiB | `native/unknown` |
-| [crictl-v1.37.0-linux-ppc64le.tar.gz.sha256](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/crictl-v1.37.0-linux-ppc64le.tar.gz.sha256) | 65 B | `other` |
-| [crictl-v1.37.0-linux-ppc64le.tar.gz.sha512](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/crictl-v1.37.0-linux-ppc64le.tar.gz.sha512) | 129 B | `other` |
-| [crictl-v1.37.0-linux-riscv64.tar.gz](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/crictl-v1.37.0-linux-riscv64.tar.gz) | 17.6 MiB | `native/linux/riscv64` |
-| [crictl-v1.37.0-linux-riscv64.tar.gz.sha256](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/crictl-v1.37.0-linux-riscv64.tar.gz.sha256) | 65 B | `native/linux/riscv64` |
-| [crictl-v1.37.0-linux-riscv64.tar.gz.sha512](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/crictl-v1.37.0-linux-riscv64.tar.gz.sha512) | 129 B | `native/linux/riscv64` |
-| [crictl-v1.37.0-linux-s390x.tar.gz](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/crictl-v1.37.0-linux-s390x.tar.gz) | 18.5 MiB | `native/unknown` |
-| [crictl-v1.37.0-linux-s390x.tar.gz.sha256](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/crictl-v1.37.0-linux-s390x.tar.gz.sha256) | 65 B | `other` |
-| [crictl-v1.37.0-linux-s390x.tar.gz.sha512](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/crictl-v1.37.0-linux-s390x.tar.gz.sha512) | 129 B | `other` |
-| [crictl-v1.37.0-windows-386.tar.gz](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/crictl-v1.37.0-windows-386.tar.gz) | 18.3 MiB | `native/win/x64` |
-| [crictl-v1.37.0-windows-386.tar.gz.sha256](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/crictl-v1.37.0-windows-386.tar.gz.sha256) | 65 B | `native/win/x64` |
-| [crictl-v1.37.0-windows-386.tar.gz.sha512](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/crictl-v1.37.0-windows-386.tar.gz.sha512) | 129 B | `native/win/x64` |
-| [crictl-v1.37.0-windows-amd64.tar.gz](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/crictl-v1.37.0-windows-amd64.tar.gz) | 19.0 MiB | `native/win/x64` |
-| [crictl-v1.37.0-windows-amd64.tar.gz.sha256](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/crictl-v1.37.0-windows-amd64.tar.gz.sha256) | 65 B | `native/win/x64` |
-| [crictl-v1.37.0-windows-amd64.tar.gz.sha512](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/crictl-v1.37.0-windows-amd64.tar.gz.sha512) | 129 B | `native/win/x64` |
-| [critest-v1.37.0-darwin-amd64.tar.gz](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/critest-v1.37.0-darwin-amd64.tar.gz) | 19.3 MiB | `native/darwin/x64` |
-| [critest-v1.37.0-darwin-amd64.tar.gz.sha256](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/critest-v1.37.0-darwin-amd64.tar.gz.sha256) | 65 B | `native/darwin/x64` |
-| [critest-v1.37.0-darwin-amd64.tar.gz.sha512](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/critest-v1.37.0-darwin-amd64.tar.gz.sha512) | 129 B | `native/darwin/x64` |
-| [critest-v1.37.0-darwin-arm64.tar.gz](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/critest-v1.37.0-darwin-arm64.tar.gz) | 18.0 MiB | `native/darwin/arm64` |
-| [critest-v1.37.0-darwin-arm64.tar.gz.sha256](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/critest-v1.37.0-darwin-arm64.tar.gz.sha256) | 65 B | `native/darwin/arm64` |
-| [critest-v1.37.0-darwin-arm64.tar.gz.sha512](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/critest-v1.37.0-darwin-arm64.tar.gz.sha512) | 129 B | `native/darwin/arm64` |
-| [critest-v1.37.0-linux-386.tar.gz](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/critest-v1.37.0-linux-386.tar.gz) | 18.8 MiB | `native/unknown` |
-| [critest-v1.37.0-linux-386.tar.gz.sha256](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/critest-v1.37.0-linux-386.tar.gz.sha256) | 65 B | `other` |
-| [critest-v1.37.0-linux-386.tar.gz.sha512](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/critest-v1.37.0-linux-386.tar.gz.sha512) | 129 B | `other` |
-| [critest-v1.37.0-linux-amd64.tar.gz](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/critest-v1.37.0-linux-amd64.tar.gz) | 19.8 MiB | `native/linux/x64` |
-| [critest-v1.37.0-linux-amd64.tar.gz.sha256](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/critest-v1.37.0-linux-amd64.tar.gz.sha256) | 65 B | `native/linux/x64` |
-| [critest-v1.37.0-linux-amd64.tar.gz.sha512](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/critest-v1.37.0-linux-amd64.tar.gz.sha512) | 129 B | `native/linux/x64` |
-| [critest-v1.37.0-linux-arm64.tar.gz](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/critest-v1.37.0-linux-arm64.tar.gz) | 18.0 MiB | `native/linux/arm64` |
-| [critest-v1.37.0-linux-arm64.tar.gz.sha256](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/critest-v1.37.0-linux-arm64.tar.gz.sha256) | 65 B | `native/linux/arm64` |
-| [critest-v1.37.0-linux-arm64.tar.gz.sha512](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/critest-v1.37.0-linux-arm64.tar.gz.sha512) | 129 B | `native/linux/arm64` |
-| [critest-v1.37.0-windows-386.tar.gz](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/critest-v1.37.0-windows-386.tar.gz) | 18.1 MiB | `native/win/x64` |
-| [critest-v1.37.0-windows-386.tar.gz.sha256](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/critest-v1.37.0-windows-386.tar.gz.sha256) | 65 B | `native/win/x64` |
-| [critest-v1.37.0-windows-386.tar.gz.sha512](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/critest-v1.37.0-windows-386.tar.gz.sha512) | 129 B | `native/win/x64` |
-| [critest-v1.37.0-windows-amd64.tar.gz](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/critest-v1.37.0-windows-amd64.tar.gz) | 18.8 MiB | `native/win/x64` |
-| [critest-v1.37.0-windows-amd64.tar.gz.sha256](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/critest-v1.37.0-windows-amd64.tar.gz.sha256) | 65 B | `native/win/x64` |
-| [critest-v1.37.0-windows-amd64.tar.gz.sha512](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.37.0/critest-v1.37.0-windows-amd64.tar.gz.sha512) | 129 B | `native/win/x64` |
+| [crictl-v1.38.0-darwin-amd64.tar.gz](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/crictl-v1.38.0-darwin-amd64.tar.gz) | 20.2 MiB | `native/darwin/x64` |
+| [crictl-v1.38.0-darwin-amd64.tar.gz.sha256](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/crictl-v1.38.0-darwin-amd64.tar.gz.sha256) | 65 B | `native/darwin/x64` |
+| [crictl-v1.38.0-darwin-amd64.tar.gz.sha512](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/crictl-v1.38.0-darwin-amd64.tar.gz.sha512) | 129 B | `native/darwin/x64` |
+| [crictl-v1.38.0-darwin-arm64.tar.gz](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/crictl-v1.38.0-darwin-arm64.tar.gz) | 18.8 MiB | `native/darwin/arm64` |
+| [crictl-v1.38.0-darwin-arm64.tar.gz.sha256](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/crictl-v1.38.0-darwin-arm64.tar.gz.sha256) | 65 B | `native/darwin/arm64` |
+| [crictl-v1.38.0-darwin-arm64.tar.gz.sha512](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/crictl-v1.38.0-darwin-arm64.tar.gz.sha512) | 129 B | `native/darwin/arm64` |
+| [crictl-v1.38.0-linux-386.tar.gz](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/crictl-v1.38.0-linux-386.tar.gz) | 18.6 MiB | `native/unknown` |
+| [crictl-v1.38.0-linux-386.tar.gz.sha256](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/crictl-v1.38.0-linux-386.tar.gz.sha256) | 65 B | `other` |
+| [crictl-v1.38.0-linux-386.tar.gz.sha512](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/crictl-v1.38.0-linux-386.tar.gz.sha512) | 129 B | `other` |
+| [crictl-v1.38.0-linux-amd64.tar.gz](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/crictl-v1.38.0-linux-amd64.tar.gz) | 19.5 MiB | `native/linux/x64` |
+| [crictl-v1.38.0-linux-amd64.tar.gz.sha256](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/crictl-v1.38.0-linux-amd64.tar.gz.sha256) | 65 B | `native/linux/x64` |
+| [crictl-v1.38.0-linux-amd64.tar.gz.sha512](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/crictl-v1.38.0-linux-amd64.tar.gz.sha512) | 129 B | `native/linux/x64` |
+| [crictl-v1.38.0-linux-arm64.tar.gz](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/crictl-v1.38.0-linux-arm64.tar.gz) | 17.7 MiB | `native/linux/arm64` |
+| [crictl-v1.38.0-linux-arm64.tar.gz.sha256](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/crictl-v1.38.0-linux-arm64.tar.gz.sha256) | 65 B | `native/linux/arm64` |
+| [crictl-v1.38.0-linux-arm64.tar.gz.sha512](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/crictl-v1.38.0-linux-arm64.tar.gz.sha512) | 129 B | `native/linux/arm64` |
+| [crictl-v1.38.0-linux-mips64le.tar.gz](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/crictl-v1.38.0-linux-mips64le.tar.gz) | 17.3 MiB | `native/unknown` |
+| [crictl-v1.38.0-linux-mips64le.tar.gz.sha256](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/crictl-v1.38.0-linux-mips64le.tar.gz.sha256) | 65 B | `other` |
+| [crictl-v1.38.0-linux-mips64le.tar.gz.sha512](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/crictl-v1.38.0-linux-mips64le.tar.gz.sha512) | 129 B | `other` |
+| [crictl-v1.38.0-linux-ppc64le.tar.gz](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/crictl-v1.38.0-linux-ppc64le.tar.gz) | 18.1 MiB | `native/unknown` |
+| [crictl-v1.38.0-linux-ppc64le.tar.gz.sha256](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/crictl-v1.38.0-linux-ppc64le.tar.gz.sha256) | 65 B | `other` |
+| [crictl-v1.38.0-linux-ppc64le.tar.gz.sha512](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/crictl-v1.38.0-linux-ppc64le.tar.gz.sha512) | 129 B | `other` |
+| [crictl-v1.38.0-linux-riscv64.tar.gz](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/crictl-v1.38.0-linux-riscv64.tar.gz) | 18.5 MiB | `native/linux/riscv64` |
+| [crictl-v1.38.0-linux-riscv64.tar.gz.sha256](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/crictl-v1.38.0-linux-riscv64.tar.gz.sha256) | 65 B | `native/linux/riscv64` |
+| [crictl-v1.38.0-linux-riscv64.tar.gz.sha512](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/crictl-v1.38.0-linux-riscv64.tar.gz.sha512) | 129 B | `native/linux/riscv64` |
+| [crictl-v1.38.0-linux-s390x.tar.gz](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/crictl-v1.38.0-linux-s390x.tar.gz) | 19.2 MiB | `native/unknown` |
+| [crictl-v1.38.0-linux-s390x.tar.gz.sha256](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/crictl-v1.38.0-linux-s390x.tar.gz.sha256) | 65 B | `other` |
+| [crictl-v1.38.0-linux-s390x.tar.gz.sha512](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/crictl-v1.38.0-linux-s390x.tar.gz.sha512) | 129 B | `other` |
+| [crictl-v1.38.0-windows-386.tar.gz](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/crictl-v1.38.0-windows-386.tar.gz) | 19.2 MiB | `native/win/x64` |
+| [crictl-v1.38.0-windows-386.tar.gz.sha256](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/crictl-v1.38.0-windows-386.tar.gz.sha256) | 65 B | `native/win/x64` |
+| [crictl-v1.38.0-windows-386.tar.gz.sha512](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/crictl-v1.38.0-windows-386.tar.gz.sha512) | 129 B | `native/win/x64` |
+| [crictl-v1.38.0-windows-amd64.tar.gz](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/crictl-v1.38.0-windows-amd64.tar.gz) | 19.8 MiB | `native/win/x64` |
+| [crictl-v1.38.0-windows-amd64.tar.gz.sha256](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/crictl-v1.38.0-windows-amd64.tar.gz.sha256) | 65 B | `native/win/x64` |
+| [crictl-v1.38.0-windows-amd64.tar.gz.sha512](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/crictl-v1.38.0-windows-amd64.tar.gz.sha512) | 129 B | `native/win/x64` |
+| [critest-v1.38.0-darwin-amd64.tar.gz](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/critest-v1.38.0-darwin-amd64.tar.gz) | 19.9 MiB | `native/darwin/x64` |
+| [critest-v1.38.0-darwin-amd64.tar.gz.sha256](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/critest-v1.38.0-darwin-amd64.tar.gz.sha256) | 65 B | `native/darwin/x64` |
+| [critest-v1.38.0-darwin-amd64.tar.gz.sha512](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/critest-v1.38.0-darwin-amd64.tar.gz.sha512) | 129 B | `native/darwin/x64` |
+| [critest-v1.38.0-darwin-arm64.tar.gz](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/critest-v1.38.0-darwin-arm64.tar.gz) | 18.5 MiB | `native/darwin/arm64` |
+| [critest-v1.38.0-darwin-arm64.tar.gz.sha256](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/critest-v1.38.0-darwin-arm64.tar.gz.sha256) | 65 B | `native/darwin/arm64` |
+| [critest-v1.38.0-darwin-arm64.tar.gz.sha512](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/critest-v1.38.0-darwin-arm64.tar.gz.sha512) | 129 B | `native/darwin/arm64` |
+| [critest-v1.38.0-linux-386.tar.gz](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/critest-v1.38.0-linux-386.tar.gz) | 19.6 MiB | `native/unknown` |
+| [critest-v1.38.0-linux-386.tar.gz.sha256](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/critest-v1.38.0-linux-386.tar.gz.sha256) | 65 B | `other` |
+| [critest-v1.38.0-linux-386.tar.gz.sha512](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/critest-v1.38.0-linux-386.tar.gz.sha512) | 129 B | `other` |
+| [critest-v1.38.0-linux-amd64.tar.gz](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/critest-v1.38.0-linux-amd64.tar.gz) | 20.7 MiB | `native/linux/x64` |
+| [critest-v1.38.0-linux-amd64.tar.gz.sha256](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/critest-v1.38.0-linux-amd64.tar.gz.sha256) | 65 B | `native/linux/x64` |
+| [critest-v1.38.0-linux-amd64.tar.gz.sha512](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/critest-v1.38.0-linux-amd64.tar.gz.sha512) | 129 B | `native/linux/x64` |
+| [critest-v1.38.0-linux-arm64.tar.gz](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/critest-v1.38.0-linux-arm64.tar.gz) | 18.8 MiB | `native/linux/arm64` |
+| [critest-v1.38.0-linux-arm64.tar.gz.sha256](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/critest-v1.38.0-linux-arm64.tar.gz.sha256) | 65 B | `native/linux/arm64` |
+| [critest-v1.38.0-linux-arm64.tar.gz.sha512](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/critest-v1.38.0-linux-arm64.tar.gz.sha512) | 129 B | `native/linux/arm64` |
+| [critest-v1.38.0-windows-386.tar.gz](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/critest-v1.38.0-windows-386.tar.gz) | 18.9 MiB | `native/win/x64` |
+| [critest-v1.38.0-windows-386.tar.gz.sha256](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/critest-v1.38.0-windows-386.tar.gz.sha256) | 65 B | `native/win/x64` |
+| [critest-v1.38.0-windows-386.tar.gz.sha512](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/critest-v1.38.0-windows-386.tar.gz.sha512) | 129 B | `native/win/x64` |
+| [critest-v1.38.0-windows-amd64.tar.gz](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/critest-v1.38.0-windows-amd64.tar.gz) | 19.6 MiB | `native/win/x64` |
+| [critest-v1.38.0-windows-amd64.tar.gz.sha256](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/critest-v1.38.0-windows-amd64.tar.gz.sha256) | 65 B | `native/win/x64` |
+| [critest-v1.38.0-windows-amd64.tar.gz.sha512](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/critest-v1.38.0-windows-amd64.tar.gz.sha512) | 129 B | `native/win/x64` |
 
 ## Improve this data
 
@@ -132,4 +132,4 @@ Install metadata for cri-tools lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:58:05Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T15:16:01Z._

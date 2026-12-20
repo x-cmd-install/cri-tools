@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,039 · **Forks**: 495 · **Open issues**: 426 · **Contributors**: 579
+- **Stars**: 2,039 · **Forks**: 496 · **Open issues**: 426 · **Contributors**: 579
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 1 | 8 | 2 | 2 | 0 | 9 |
-| last60d | 2026-10-20 | 1 | 20 | 3 | 2 | 0 | 21 |
-| 90d | 2026-09-20 | 1 | 39 | 6 | 4 | 0 | 41 |
-| last180d | 2026-06-22 | 2 | 84 | 9 | 7 | 1 | 94 |
-| 360d | 2025-12-24 | 3 | 211 | 10 | 19 | 3 | 225 |
-| last720d | 2024-12-29 | 6 | 382 | 10 | 37 | 3 | 770 |
+| 30d | 2026-11-20 | 1 | 8 | 2 | 2 | 0 | 9 |
+| last60d | 2026-10-21 | 1 | 20 | 3 | 2 | 0 | 21 |
+| 90d | 2026-09-21 | 1 | 38 | 6 | 4 | 0 | 41 |
+| last180d | 2026-06-23 | 2 | 83 | 9 | 7 | 1 | 94 |
+| 360d | 2025-12-25 | 3 | 211 | 10 | 18 | 3 | 225 |
+| last720d | 2024-12-30 | 6 | 382 | 10 | 37 | 3 | 770 |
 
 ## Release assets
 
@@ -132,4 +132,4 @@ Install metadata for cri-tools lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:22:54Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:11:50Z._

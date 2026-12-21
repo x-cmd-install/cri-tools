@@ -14,15 +14,15 @@ x install cri-tools
 
 ## Code insight
 
-Total: **929,773** lines of code across **2798** files in the top 5 languages.
+Total: **929,788** lines of code across **2798** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 914,569 | 167,219 | 90,598 | 2699 |
+| Go | 914,572 | 167,221 | 90,602 | 2699 |
 | AssemblyGAS | 6,920 | 439 | 1,833 | 52 |
 | Protobuf | 3,568 | 8,079 | 1,640 | 10 |
 | Sh | 1,739 | 432 | 217 | 20 |
-| Yaml | 1,266 | 65 | 110 | 17 |
+| Yaml | 1,278 | 71 | 111 | 17 |
 
 ## OpenSSF Scorecard
 
@@ -42,7 +42,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.38.0` (2026-12-16)
-- **Last commit**: 2026-12-15
+- **Last commit**: 2026-12-20
 - **Assets in release**: 54
 
 ## Popularity
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 44 · **Merged PRs**: 1572 · **Open PRs**: 10 · **Closed issues**: 422 · **Open issues**: 4 · **Commits**: 3272
+- **Releases**: 44 · **Merged PRs**: 1574 · **Open PRs**: 9 · **Closed issues**: 422 · **Open issues**: 4 · **Commits**: 3276
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 1 | 8 | 2 | 2 | 0 | 9 |
-| last60d | 2026-10-21 | 1 | 20 | 3 | 2 | 0 | 21 |
-| 90d | 2026-09-21 | 1 | 38 | 6 | 4 | 0 | 41 |
-| last180d | 2026-06-23 | 2 | 83 | 9 | 7 | 1 | 94 |
-| 360d | 2025-12-25 | 3 | 211 | 10 | 18 | 3 | 225 |
-| last720d | 2024-12-30 | 6 | 382 | 10 | 37 | 3 | 770 |
+| 30d | 2026-11-21 | 1 | 10 | 1 | 2 | 0 | 10 |
+| last60d | 2026-10-22 | 1 | 22 | 2 | 2 | 0 | 21 |
+| 90d | 2026-09-22 | 1 | 40 | 5 | 4 | 0 | 41 |
+| last180d | 2026-06-24 | 2 | 82 | 8 | 7 | 1 | 85 |
+| 360d | 2025-12-26 | 3 | 213 | 9 | 18 | 3 | 227 |
+| last720d | 2024-12-31 | 6 | 384 | 9 | 37 | 3 | 773 |
 
 ## Release assets
 
@@ -132,4 +132,4 @@ Install metadata for cri-tools lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:11:50Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:49:04Z._

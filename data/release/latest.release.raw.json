@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 21149356,
       "digest": "sha256:1598ba9051af4934000966e3f62a5d49bad46c4e2fe807f3666a39f796d0550b",
-      "download_count": 40,
+      "download_count": 46,
       "created_at": "2026-12-16T07:42:38Z",
       "updated_at": "2026-12-16T07:42:40Z",
       "browser_download_url": "https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/crictl-v1.38.0-darwin-amd64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 19717823,
       "digest": "sha256:f334f95e83bbdb5d364ae63037f5061d1a69d397393436a16bc83fe341505652",
-      "download_count": 31,
+      "download_count": 35,
       "created_at": "2026-12-16T07:42:33Z",
       "updated_at": "2026-12-16T07:42:36Z",
       "browser_download_url": "https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/crictl-v1.38.0-darwin-arm64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 19488459,
       "digest": "sha256:af6f8e6aa682254ee833a1f881bc8674ad8fc7cb0b82175a93704d64ade4a704",
-      "download_count": 19,
+      "download_count": 20,
       "created_at": "2026-12-16T07:42:30Z",
       "updated_at": "2026-12-16T07:42:31Z",
       "browser_download_url": "https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/crictl-v1.38.0-linux-386.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 20461577,
       "digest": "sha256:0c88573bc61e6af0093ccd65297532d22955456a4cdd953454e32eb0c6be40a9",
-      "download_count": 16772,
+      "download_count": 20074,
       "created_at": "2026-12-16T07:42:26Z",
       "updated_at": "2026-12-16T07:42:27Z",
       "browser_download_url": "https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/crictl-v1.38.0-linux-amd64.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:ff95967e7675cb035be9cae8365d17e5868bdb70a41d782f1804c47f01d030a9",
-      "download_count": 503,
+      "download_count": 584,
       "created_at": "2026-12-16T07:42:25Z",
       "updated_at": "2026-12-16T07:42:25Z",
       "browser_download_url": "https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/crictl-v1.38.0-linux-amd64.tar.gz.sha256"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 129,
       "digest": "sha256:6a488eddd9dd4fd3b343fff17286ebc8ceb65ccc1ded9680f4cf4ae81198c1b3",
-      "download_count": 25,
+      "download_count": 27,
       "created_at": "2026-12-16T07:42:24Z",
       "updated_at": "2026-12-16T07:42:25Z",
       "browser_download_url": "https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/crictl-v1.38.0-linux-amd64.tar.gz.sha512"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 18608538,
       "digest": "sha256:7466d61c9963da916b51a737e359eec68fc5f02a496bda9114cf39a2ab7b2a30",
-      "download_count": 1065,
+      "download_count": 1273,
       "created_at": "2026-12-16T07:42:22Z",
       "updated_at": "2026-12-16T07:42:24Z",
       "browser_download_url": "https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/crictl-v1.38.0-linux-arm64.tar.gz"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:53242a4d95be0cd2600e36c8a79c5551e9a61cab4aa6c52ba2164be56c4ce993",
-      "download_count": 102,
+      "download_count": 109,
       "created_at": "2026-12-16T07:42:21Z",
       "updated_at": "2026-12-16T07:42:22Z",
       "browser_download_url": "https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/crictl-v1.38.0-linux-arm64.tar.gz.sha256"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 129,
       "digest": "sha256:34381438acac9c9f68047fca81e921952f6d305e1b7ab6d6c34c4bc6d811c0de",
-      "download_count": 19,
+      "download_count": 20,
       "created_at": "2026-12-16T07:42:20Z",
       "updated_at": "2026-12-16T07:42:21Z",
       "browser_download_url": "https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/crictl-v1.38.0-linux-arm64.tar.gz.sha512"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 18963151,
       "digest": "sha256:eed0f14a87762ead8c4af10edb12af9a2b755a806ae412bb2c83325c601f50a2",
-      "download_count": 137,
+      "download_count": 155,
       "created_at": "2026-12-16T07:42:15Z",
       "updated_at": "2026-12-16T07:42:16Z",
       "browser_download_url": "https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/crictl-v1.38.0-linux-ppc64le.tar.gz"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 20101577,
       "digest": "sha256:6a61ebff172f0cda4fd4c163b71987420d2408c8d8d1d1e87f9208771e4b302e",
-      "download_count": 151,
+      "download_count": 172,
       "created_at": "2026-12-16T07:42:08Z",
       "updated_at": "2026-12-16T07:42:09Z",
       "browser_download_url": "https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/crictl-v1.38.0-linux-s390x.tar.gz"
@@ -1147,7 +1147,7 @@
       "state": "uploaded",
       "size": 20800985,
       "digest": "sha256:1c2102b14ae8781956f5ee5c662d42d21044e1c4923f19c1ebf301cafae1559c",
-      "download_count": 513,
+      "download_count": 647,
       "created_at": "2026-12-16T07:42:00Z",
       "updated_at": "2026-12-16T07:42:02Z",
       "browser_download_url": "https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/crictl-v1.38.0-windows-amd64.tar.gz"
@@ -1183,7 +1183,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:53952ab314c9d62bfb7097e3645363b2d7638065f3dd55490bfa124940686499",
-      "download_count": 22,
+      "download_count": 27,
       "created_at": "2026-12-16T07:42:00Z",
       "updated_at": "2026-12-16T07:42:00Z",
       "browser_download_url": "https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/crictl-v1.38.0-windows-amd64.tar.gz.sha256"
@@ -1579,7 +1579,7 @@
       "state": "uploaded",
       "size": 21692940,
       "digest": "sha256:eaf9784311d60b94262ece661de47d9c1c4ed02e43a06cea831c994f4199d28c",
-      "download_count": 35,
+      "download_count": 41,
       "created_at": "2026-12-16T07:41:46Z",
       "updated_at": "2026-12-16T07:41:47Z",
       "browser_download_url": "https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/critest-v1.38.0-linux-amd64.tar.gz"

@@ -47,22 +47,22 @@ x install cri-tools
 
 ## 流行度
 
-- **Star**: 2,040 · **Fork**: 497 · **开放 issue**: 426 · **贡献者**: 580
+- **Star**: 2,040 · **Fork**: 497 · **开放 issue**: 428 · **贡献者**: 580
 
 ## 累计统计
 
-- **发布数**: 44 · **已合并 PR**: 1574 · **开放 PR**: 9 · **已关闭 issue**: 422 · **开放 issue**: 4 · **提交数**: 3276
+- **发布数**: 44 · **已合并 PR**: 1574 · **开放 PR**: 9 · **已关闭 issue**: 422 · **开放 issue**: 6 · **提交数**: 3276
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 1 | 9 | 1 | 2 | 0 | 10 |
-| last60d | 2026-10-25 | 1 | 22 | 2 | 2 | 0 | 21 |
-| 90d | 2026-09-25 | 1 | 39 | 5 | 4 | 0 | 41 |
-| last180d | 2026-06-27 | 2 | 81 | 8 | 7 | 1 | 85 |
-| 360d | 2025-12-29 | 3 | 213 | 9 | 18 | 3 | 227 |
-| last720d | 2025-01-03 | 6 | 382 | 9 | 37 | 3 | 772 |
+| 30d | 2026-11-26 | 1 | 9 | 1 | 2 | 2 | 10 |
+| last60d | 2026-10-27 | 1 | 20 | 1 | 2 | 2 | 21 |
+| 90d | 2026-09-27 | 1 | 39 | 5 | 4 | 2 | 41 |
+| last180d | 2026-06-29 | 2 | 78 | 8 | 7 | 3 | 85 |
+| 360d | 2025-12-31 | 3 | 213 | 9 | 18 | 5 | 227 |
+| last720d | 2025-01-05 | 6 | 381 | 9 | 37 | 5 | 769 |
 
 ## Release 资产
 
@@ -123,6 +123,20 @@ x install cri-tools
 | [critest-v1.38.0-windows-amd64.tar.gz.sha256](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/critest-v1.38.0-windows-amd64.tar.gz.sha256) | 65 B | `native/win/x64` |
 | [critest-v1.38.0-windows-amd64.tar.gz.sha512](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/critest-v1.38.0-windows-amd64.tar.gz.sha512) | 129 B | `native/win/x64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/cri-tools) 上共有 **66** 个发行版报告此项目。**1** 个 ✅ 已是最新上游版本，**50** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Arch | `1.37.0` | ⚠️ outdated |
+| Homebrew | `1.38.0` | ✅ latest |
+| Fedora rawhide | `1.29.0` | ⚠️ outdated |
+| Nix unstable | `1.37.0` | ⚠️ outdated |
+| Void | `1.36.0` | ⚠️ outdated |
+| Alpine edge | `1.36.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `1.37.0` | ⚠️ outdated |
+
 ## 改进这些数据
 
 cri-tools 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `cri-tools` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -132,4 +146,4 @@ cri-tools 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261224.yml` · 2026-12-24T06:16:19Z._
+_数据快照: `data/card/261226.yml` · 2026-12-26T06:03:15Z._

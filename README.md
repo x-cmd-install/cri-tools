@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,040 · **Forks**: 497 · **Open issues**: 426 · **Contributors**: 580
+- **Stars**: 2,040 · **Forks**: 497 · **Open issues**: 428 · **Contributors**: 580
 
 ## Totals (cumulative)
 
-- **Releases**: 44 · **Merged PRs**: 1574 · **Open PRs**: 9 · **Closed issues**: 422 · **Open issues**: 4 · **Commits**: 3276
+- **Releases**: 44 · **Merged PRs**: 1574 · **Open PRs**: 9 · **Closed issues**: 422 · **Open issues**: 6 · **Commits**: 3276
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 1 | 9 | 1 | 2 | 0 | 10 |
-| last60d | 2026-10-25 | 1 | 22 | 2 | 2 | 0 | 21 |
-| 90d | 2026-09-25 | 1 | 39 | 5 | 4 | 0 | 41 |
-| last180d | 2026-06-27 | 2 | 81 | 8 | 7 | 1 | 85 |
-| 360d | 2025-12-29 | 3 | 213 | 9 | 18 | 3 | 227 |
-| last720d | 2025-01-03 | 6 | 382 | 9 | 37 | 3 | 772 |
+| 30d | 2026-11-26 | 1 | 9 | 1 | 2 | 2 | 10 |
+| last60d | 2026-10-27 | 1 | 20 | 1 | 2 | 2 | 21 |
+| 90d | 2026-09-27 | 1 | 39 | 5 | 4 | 2 | 41 |
+| last180d | 2026-06-29 | 2 | 78 | 8 | 7 | 3 | 85 |
+| 360d | 2025-12-31 | 3 | 213 | 9 | 18 | 5 | 227 |
+| last720d | 2025-01-05 | 6 | 381 | 9 | 37 | 5 | 769 |
 
 ## Release assets
 
@@ -123,6 +123,20 @@ Lowest-scoring checks:
 | [critest-v1.38.0-windows-amd64.tar.gz.sha256](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/critest-v1.38.0-windows-amd64.tar.gz.sha256) | 65 B | `native/win/x64` |
 | [critest-v1.38.0-windows-amd64.tar.gz.sha512](https://github.com/kubernetes-sigs/cri-tools/releases/download/v1.38.0/critest-v1.38.0-windows-amd64.tar.gz.sha512) | 129 B | `native/win/x64` |
 
+## Distribution status
+
+Reported by **66** distros on [repology.org](https://repology.org/project/cri-tools). **1** are ✅ on the latest upstream release, **50** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `1.37.0` | ⚠️ outdated |
+| Homebrew | `1.38.0` | ✅ latest |
+| Fedora rawhide | `1.29.0` | ⚠️ outdated |
+| Nix unstable | `1.37.0` | ⚠️ outdated |
+| Void | `1.36.0` | ⚠️ outdated |
+| Alpine edge | `1.36.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `1.37.0` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for cri-tools lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `cri-tools` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -132,4 +146,4 @@ Install metadata for cri-tools lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:16:19Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:03:14Z._

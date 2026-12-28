@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,040 · **Forks**: 497 · **Open issues**: 428 · **Contributors**: 580
+- **Stars**: 2,041 · **Forks**: 497 · **Open issues**: 428 · **Contributors**: 580
 
 ## Totals (cumulative)
 
-- **Releases**: 44 · **Merged PRs**: 1574 · **Open PRs**: 9 · **Closed issues**: 422 · **Open issues**: 6 · **Commits**: 3276
+- **Releases**: 44 · **Merged PRs**: 1574 · **Open PRs**: 9 · **Closed issues**: 424 · **Open issues**: 4 · **Commits**: 3276
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 1 | 9 | 1 | 2 | 2 | 10 |
-| last60d | 2026-10-28 | 1 | 20 | 1 | 2 | 2 | 21 |
-| 90d | 2026-09-28 | 1 | 37 | 5 | 4 | 2 | 41 |
-| last180d | 2026-06-30 | 2 | 77 | 8 | 7 | 3 | 85 |
-| 360d | 2026-01-01 | 3 | 213 | 9 | 18 | 5 | 227 |
-| last720d | 2025-01-06 | 6 | 380 | 9 | 37 | 5 | 768 |
+| 30d | 2026-11-28 | 1 | 9 | 1 | 4 | 0 | 10 |
+| last60d | 2026-10-29 | 1 | 19 | 1 | 4 | 0 | 19 |
+| 90d | 2026-09-29 | 1 | 37 | 5 | 6 | 0 | 34 |
+| last180d | 2026-07-01 | 2 | 75 | 8 | 9 | 1 | 82 |
+| 360d | 2026-01-02 | 3 | 213 | 9 | 20 | 3 | 227 |
+| last720d | 2025-01-07 | 6 | 380 | 9 | 39 | 3 | 765 |
 
 ## Release assets
 
@@ -132,4 +132,4 @@ Install metadata for cri-tools lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T05:54:25Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T06:49:10Z._
